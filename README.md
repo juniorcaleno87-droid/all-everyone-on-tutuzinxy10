@@ -1,1 +1,0 @@
-# all-everyone-on-tutuzinxy10
